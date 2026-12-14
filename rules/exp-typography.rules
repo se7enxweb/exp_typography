@@ -1,0 +1,17 @@
+# exp_typography: the preview page for request-shield (https://github.com/se7enxweb/exp_request_shield).
+#
+# Copy this file next to your main rule file (settings/request-shield/) and include it there, after
+# "include exponential.rules":
+#
+#     include     exp-typography.rules
+#
+# exp_typography/preview is an editor page behind a sign-in and the policy exp_typography/preview. GET shows the
+# form, POST (with the form token) shows the converted text; nothing is stored. The budget only keeps a script from
+# using the page as a free conversion service.
+
+[EXP-TYPOGRAPHY-POST]    allow POST **/exp_typography/preview                       # the preview form posts; nothing else of exp_typography does
+expect POST /exp_typography/preview with pass                             answered
+[EXP-TYPOGRAPHY-BUDGET]  limit typographypreviews 120/hour at **/exp_typography/preview   # 120 previews an hour per visitor, then 429
+expect POST /admin/exp_typography/preview with pass  times 120            answered
+expect POST /admin/exp_typography/preview with pass  times 121            429
+expect GET  /exp_typography/preview with pass                             answered

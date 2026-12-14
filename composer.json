@@ -1,0 +1,47 @@
+{
+    "name": "se7enxweb/exp_typography",
+    "description": "Exponential Typography: language-aware curly quotes, apostrophes, primes, en/em dashes and ellipses for Exponential content, as a publish workflow event, a template operator and a command line converter with dry run and diff report.",
+    "type": "exponential-extension",
+    "version": "1.0.0",
+    "keywords": [
+        "Exponential",
+        "extension",
+        "typography",
+        "smart quotes",
+        "curly quotes",
+        "apostrophes",
+        "dashes",
+        "ellipsis",
+        "workflow",
+        "template operator",
+        "ezxmltext"
+    ],
+    "homepage": "https://github.com/se7enxweb/exp_typography",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/exp_typography/issues",
+        "source": "https://github.com/se7enxweb/exp_typography",
+        "docs": "https://github.com/se7enxweb/exp_typography/tree/main/doc",
+        "security": "https://github.com/se7enxweb/exp_typography/blob/main/SECURITY.md"
+    },
+    "require": {
+        "php": ">=7.4",
+        "ext-dom": "*",
+        "ext-pcre": "*",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "suggest": {
+        "ext-mbstring": "Shorter lines in the command line diff report"
+    },
+    "extra": {
+        "exponential": { "status": "supported" },
+        "exponential-extension-name": "exp_typography",
+        "ezpublish-legacy-extension-name": "exp_typography"
+    }
+}
